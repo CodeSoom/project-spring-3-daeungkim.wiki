@@ -4,7 +4,7 @@
 
 * [빌드 자동화 도구]()
 </details>
-<details markdown="2">
+<details markdown="1">
 <summary>Feelings(고민한것)</summary>
 
 </details>
