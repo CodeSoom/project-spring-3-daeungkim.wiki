@@ -8,9 +8,9 @@
 <details markdown="1">
 <summary>Feelings(고민한것)</summary>
 
-<details markdown="1">
-<summary>프론트엔드 프레임워크 검토</summary>
+    <details markdown="1">
+    <summary>프론트엔드 프레임워크 검토</summary>
 
-* [프론트엔드 프레임워크 검토 기준]()
-</details>
+    * [프론트엔드 프레임워크 검토 기준]()
+    </details>
 </details>
