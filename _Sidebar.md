@@ -2,7 +2,7 @@
 <details markdown="1">
 <summary>Findings(배운것)</summary>
 
-* [빌드 자동화 도구]()
+* [빌드 자동화 도구](https://github.com/CodeSoom/project-spring-3-daeungkim/wiki/빌드-자동화-도구)
 </details>
 <details markdown="1">
 <summary>Feelings(고민한것)</summary>
